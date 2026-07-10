@@ -1,8 +1,8 @@
 # Tugas 1 - Pemrograman Web
 
 **Identitas Mahasiswa:**
-* **Nama:** Ikhwan Abdillah
-* **NIM:** 24.12.3311
+* **Nama:** Muhammad Fauzan Andhika Pratama
+* **NIM:** 24.12.3291
 * **Jurusan:** Sistem Informasi (SI04)
 
 ---
